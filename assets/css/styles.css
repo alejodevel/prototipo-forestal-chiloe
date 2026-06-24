@@ -364,3 +364,4 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{
   .footer-inner{grid-template-columns:1fr;}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto;}}
+.imgbox .tag{ display:none; }
