@@ -1,6 +1,6 @@
 Pon aquí las imágenes con EXACTAMENTE estos nombres (ver README.md para el detalle):
 
-logo-oscuro.svg, logo-blanco.svg, sello-ambiental.png
+logo-oscuro.png, logo-blanco.png, sello-ambiental.png
 home-hero.webp, via-estandarizadas.webp, via-personalizadas.webp, cobertura-mapa.webp
 chepu-fachada.webp, chepu-1.webp, chepu-2.webp, chepu-3.webp, chepu-plano.webp
 terao-fachada.webp, terao-1.webp, terao-2.webp, terao-3.webp, terao-plano.webp
@@ -9,3 +9,6 @@ quenac-fachada.webp, quenac-1.webp, quenac-2.webp, quenac-3.webp, quenac-plano.w
 estandarizadas-hero.webp, personalizadas-hero.webp, obras-hero.webp, nosotros-hero.webp
 obra-1.webp ... obra-9.webp
 nosotros-1.webp, contacto-mapa.webp
+
+personalizadas-solucion.webp  (NUEVA: secci\xc3\xb3n Soluci\xc3\xb3n integral de Casas Personalizadas)
+Nota: el modelo "Casa Tantauco" usa archivos quenac-*.webp (la URL y los archivos siguen como quenac).

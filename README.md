@@ -39,6 +39,9 @@ Cuando pongas un archivo con ese nombre, aparece solo en su lugar (no hay que to
 
   Ejemplo Chepu: `chepu-fachada.webp`, `chepu-1.webp`, `chepu-2.webp`, `chepu-3.webp`, `chepu-plano.webp`
 
+**Casas Personalizadas**
+- `personalizadas-solucion.webp` — foto para la sección "Solución integral"
+
 **Páginas internas (foto de portada de cada una)**
 - `estandarizadas-hero.webp`
 - `personalizadas-hero.webp`
